@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenAcesClient", "OpenAcesClient\OpenAcesClient.csproj", "{53B1ECD6-14E5-4A1D-BC5F-665D53C07481}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardLib", "CardLib\CardLib.csproj", "{810E7047-E3E8-4F99-B684-316D2AD87FE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demon", "Demon\Demon.csproj", "{3C24252F-FDC5-47E4-AD2E-D58F72A32C44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53B1ECD6-14E5-4A1D-BC5F-665D53C07481}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53B1ECD6-14E5-4A1D-BC5F-665D53C07481}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53B1ECD6-14E5-4A1D-BC5F-665D53C07481}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53B1ECD6-14E5-4A1D-BC5F-665D53C07481}.Release|Any CPU.Build.0 = Release|Any CPU
+		{810E7047-E3E8-4F99-B684-316D2AD87FE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{810E7047-E3E8-4F99-B684-316D2AD87FE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{810E7047-E3E8-4F99-B684-316D2AD87FE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{810E7047-E3E8-4F99-B684-316D2AD87FE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C24252F-FDC5-47E4-AD2E-D58F72A32C44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C24252F-FDC5-47E4-AD2E-D58F72A32C44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C24252F-FDC5-47E4-AD2E-D58F72A32C44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C24252F-FDC5-47E4-AD2E-D58F72A32C44}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
